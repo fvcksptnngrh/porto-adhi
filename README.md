@@ -1,36 +1,120 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Adhi Septian - Portfolio Website
 
-## Getting Started
+Website portofolio modern dan profesional untuk menampilkan keahlian, proyek, dan pengalaman sebagai Software Engineer.
 
-First, run the development server:
+## 🚀 Fitur
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- **Desain Modern**: Interface yang bersih, minimalis, dan profesional
+- **Responsif**: Optimal di semua perangkat (desktop, tablet, mobile)
+- **Performa Tinggi**: Dibangun dengan Next.js dan optimasi SEO
+- **Interaktif**: Animasi smooth dan transisi yang menarik
+
+## 📋 Struktur Website
+
+### 1. Header/Navigasi
+- Logo/nama di pojok kiri atas
+- Menu navigasi: Home, About, Projects, Contact
+- Tombol Resume untuk mengunduh CV
+- Menu mobile yang responsif
+
+### 2. Hero Section
+- Headline yang menarik: "Software Engineer & Web Developer"
+- Sub-headline yang menjelaskan spesialisasi
+- Tombol CTA "Lihat Proyek Saya"
+- Link ke media sosial profesional (LinkedIn, GitHub, Email)
+
+### 3. About Section
+- Perkenalan diri dan minat di bidang teknologi
+- Keahlian yang dikategorikan:
+  - **Languages**: JavaScript, TypeScript, Python, Java, PHP, Go
+  - **Frameworks**: React, Next.js, Node.js, Express.js, Spring Boot, Laravel, Vue.js
+  - **Databases**: MySQL, PostgreSQL, MongoDB, Redis, SQLite
+  - **Tools**: Git, Docker, AWS, Vercel, Netlify, VS Code, Postman, Figma
+
+### 4. Projects Section
+- Galeri proyek unggulan dan proyek lainnya
+- Setiap proyek menampilkan:
+  - Nama dan deskripsi proyek
+  - Teknologi yang digunakan
+  - Link ke Live Demo dan Source Code
+  - Visual placeholder yang menarik
+
+### 5. Contact Section
+- Formulir kontak dengan validasi
+- Informasi kontak langsung
+- Link ke media sosial
+- Status feedback untuk pengiriman pesan
+
+## 🛠️ Teknologi yang Digunakan
+
+- **Frontend**: Next.js 15.4.5 dengan TypeScript
+- **Styling**: Tailwind CSS
+- **Font**: Geist Sans & Geist Mono
+- **Development**: Turbopack untuk development yang cepat
+- **Deployment**: Siap deploy ke Vercel atau Netlify
+
+## 🚀 Cara Menjalankan
+
+1. **Install dependencies**
+   ```bash
+   npm install
+   ```
+
+2. **Jalankan development server**
+   ```bash
+   npm run dev
+   ```
+
+3. **Buka browser**
+   Kunjungi [http://localhost:3000](http://localhost:3000)
+
+## 📁 Struktur Proyek
+
+```
+src/
+├── app/
+│   ├── globals.css          # Global styles
+│   ├── layout.tsx           # Root layout
+│   └── page.tsx             # Homepage
+└── components/
+    ├── Header.tsx           # Navigation header
+    ├── HeroSection.tsx      # Hero/landing section
+    ├── AboutSection.tsx     # About me section
+    ├── ProjectsSection.tsx  # Projects showcase
+    ├── ContactSection.tsx   # Contact form
+    └── Footer.tsx           # Footer component
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🎨 Desain & UX
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **Palet Warna**: Biru sebagai warna utama dengan aksen yang konsisten
+- **Tipografi**: Font Geist yang modern dan mudah dibaca
+- **Layout**: Grid system yang responsif
+- **Animasi**: Hover effects dan smooth transitions
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🔧 Kustomisasi
 
-## Learn More
+### Mengubah Informasi Personal
+1. Edit komponen `HeroSection.tsx` untuk headline dan deskripsi
+2. Update `AboutSection.tsx` untuk bio dan skills
+3. Modifikasi `ContactSection.tsx` untuk informasi kontak
 
-To learn more about Next.js, take a look at the following resources:
+### Menambah/Mengubah Proyek
+1. Edit array `projects` di `ProjectsSection.tsx`
+2. Tambahkan informasi proyek baru dengan format yang sama
+3. Update link demo dan source code
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🚀 Deployment
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Vercel (Recommended)
+1. Push code ke GitHub
+2. Connect repository di Vercel
+3. Deploy otomatis
 
-## Deploy on Vercel
+### Netlify
+1. Build project: `npm run build`
+2. Upload folder `out` ke Netlify
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Dibuat dengan ❤️ menggunakan Next.js & Tailwind CSS**
